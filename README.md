@@ -15,4 +15,4 @@
 
   art by me :) <br/>
 
-  <img src="https://github.com/itsabirbitsaplane/itsabirbitsaplane/blob/main/696664cb-0069-4694-a007-cc3dcc8a58bf.gif" width="168" height="187">
+  <img src="https://github.com/itsabirbitsaplane/itsabirbitsaplane/blob/main/696664cb-0069-4694-a007-cc3dcc8a58bf.gif" width="112" height="124.67">
