@@ -15,4 +15,4 @@
 
   art by me :) <br/>
 
-  ![](https://files.catbox.moe/ddnjjb.gif)
+  <img src="https://files.catbox.moe/ddnjjb.gif" size="0.5">
