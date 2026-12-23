@@ -14,3 +14,5 @@
   [tumblr art blog](https://tumblr.com/itsabirbitsaplane) ┊ [magma](https://magma.com/artist/itsabirbitsaplane/gallery)
 
   art by me :) <br/>
+
+  ![](https://files.catbox.moe/ddnjjb.gif)
