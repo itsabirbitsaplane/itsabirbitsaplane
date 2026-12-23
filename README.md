@@ -15,4 +15,4 @@
 
   art by me :) <br/>
 
-  <img src="https://files.catbox.moe/ddnjjb.gif" size="0.5">
+  <img src="https://github.com/itsabirbitsaplane/itsabirbitsaplane/blob/main/696664cb-0069-4694-a007-cc3dcc8a58bf.gif">
