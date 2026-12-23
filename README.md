@@ -6,7 +6,7 @@
 
   <img src="https://github.com/itsabirbitsaplane/itsabirbitsaplane/blob/main/58ee8d663545163ec1942cd6%20(1).png?raw=true" width="128" height="33"> <br/>
 
-  ur average valve (and indie games) enjoyer <br/>
+  ur average airplane (and video games) enjoyer <br/>
   wow my rentry keeps breaking this is great <br/>
   im usually offtab on pt feel free to c+h, i dont bite 🥺<br/>
   dont copy, but you can ask for inspo <br/>
