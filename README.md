@@ -4,7 +4,7 @@
 
   [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=its+a+birb!;its+a+plane!;no+wait+its+just+some+random+idiot&font=Bebas+Neue&color=fc4103&size=30)](https://git.io/typing-svg) <br/>
 
-  <img src="https://github.com/itsabirbitsaplane/itsabirbitsaplane/blob/main/ddskaap-e5bb6d32-0460-4ede-8195-30d14cc714b6%20(1).png" width="150" height="36.5"> <br/>
+  <img src="https://github.com/itsabirbitsaplane/itsabirbitsaplane/blob/main/58ee8d663545163ec1942cd6%20(1).png?raw=true" width="128" height="33"> <br/>
 
   ur average valve (and indie games) enjoyer <br/>
   wow my rentry keeps breaking this is great <br/>
